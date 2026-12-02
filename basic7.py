@@ -1,0 +1,13 @@
+tuples=("C","D","A","A","B","B","A")
+go=list(tuples)
+print(go)
+go.sort(reverse=True)
+print(go)
+# x=input("Enter The Movie Name:")
+# y=input("Enter The Movie Name:")
+# z=input("Enter The Movie Name:")
+# aa=[]
+# aa.append(x)
+# aa.append(y)
+# aa.append(z)
+# print(aa)
